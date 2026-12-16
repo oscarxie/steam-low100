@@ -42,11 +42,36 @@ def picture(url, filename, width, force=False):
         image.thumbnail((width, width), Image.Resampling.LANCZOS)
         image.convert('RGB').save(dest, quality=88, method=5)
 
+def apply_price(game, price, checked):
+    original, current, discount = price['initial'], price['final'], price['discount_percent']
+    if (price['currency'] != 'CNY' or not 0 < current <= original or not 0 <= discount < 100
+            or abs(original * (100 - discount) - current * 100) >= 100):
+        raise ValueError(f"Invalid Steam China price for {game['id']}: {price}")
+    previous_day = game['checked'][:10]
+    if checked < game['checked'] or game['history'][-1]['day'] >= previous_day:
+        raise ValueError(f"Out-of-order prices for {game['id']}")
+    if previous_day < checked[:10]:
+        game['history'].append({'day': previous_day, 'price': game['price']})
+    game.update(price=current, original=original, discount=discount, checked=checked)
+
+def refresh_prices(games):
+    for start in range(0, len(games), 20):
+        batch = games[start:start+20]
+        ids = ','.join(str(game['id']) for game in batch)
+        url = f'https://store.steampowered.com/api/appdetails?appids={ids}&cc=cn&l=schinese&filters=price_overview'
+        quotes = get(url).json()
+        checked = datetime.now(ZONE).isoformat(timespec='minutes')
+        for game in batch:
+            quote = quotes[str(game['id'])]
+            if not quote['success']:
+                raise ValueError(f"Missing Steam China price for {game['id']}")
+            apply_price(game, quote['data']['price_overview'], checked)
+        print(f"{checked}  {start + len(batch)}/{len(games)} CNY prices verified", flush=True)
+
 def refresh(game, media=False):
     app = game['id']
     d = store(app, True)
-    price = d['price_overview']
-    game.update(price=price['final'], original=price['initial'], discount=price['discount_percent'], checked=d['checked'])
+    apply_price(game, d['price_overview'], d['checked'])
     try:
         url = f'https://anyoneplaying.com/api/v1/games/{app}?locale=zh-Hans&storeCountry=CN'
         reviews = get(url).json()['data']['reviews']
@@ -68,16 +93,22 @@ def save(games):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
-    parser.add_argument('--media',action='store_true',help='also refresh card art')
+    mode=parser.add_mutually_exclusive_group()
+    mode.add_argument('--media',action='store_true',help='also refresh card art')
+    mode.add_argument('--prices-only',action='store_true',help='batch update Steam China prices only')
     parser.add_argument('--id',type=int,help='refresh one AppID')
     args=parser.parse_args()
     games=json.loads(DATA.read_text(encoding='utf8'))
-    if args.id and not any(g['id']==args.id for g in games):
+    selected=[g for g in games if args.id is None or g['id']==args.id]
+    if not selected:
         parser.error('Unknown AppID')
-    for g in games:
-        if not args.id or args.id==g['id']:
+    if args.prices_only:
+        refresh_prices(selected)
+    else:
+        for g in selected:
             print(g['name'],flush=True)
             refresh(g,args.media)
-            if g['price']<g['low']:
-                print('New lower quote. Recheck the dated SteamDB reference for',g['id'])
+    for g in selected:
+        if g['price']<g['low']:
+            print('New lower quote. Recheck the dated SteamDB reference for',g['id'])
     save(games)

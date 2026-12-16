@@ -7,6 +7,10 @@ for (const [n, g] of data.entries()) {
   assert(g.name && g.en && g.intro && g.review && g.event && g.slug)
   assert(g.score >= 0 && g.score <= 100 && g.total > 0)
   assert(g.original >= g.price && g.price > 0 && g.saleBase > g.low && g.low > 0)
+  assert(Number.isFinite(Date.parse(g.checked)), g.name)
+  assert(Math.abs(g.original * (100 - g.discount) - g.price * 100) < 100, g.name)
+  const days = [...g.history.map((h) => h.day), g.checked.slice(0, 10)]
+  assert(days.every((day, i) => i === 0 || day > days[i - 1]), g.name)
   assert(Math.abs((g.saleBase * (100 - g.cut)) / 100 - g.low) < 1)
   assert(g.history.some((h) => h.price === g.low && h.day === g.date.slice(0, 10)))
   assert(g.date >= '2026-11-19' && g.date < '2026-12-01T02')

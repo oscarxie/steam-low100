@@ -46,11 +46,11 @@ git push -u origin main
 
 ```sh
 python -m pip install -r scripts/requirements.txt
-python scripts/update.py
+python scripts/update.py --prices-only
 npm run build
 ```
 
-脚本更新 Steam 国区现价和可用评价。可加 `--id 1091500` 更新单款，加 `--media` 刷新封面。遇到价格缺失、非人民币报价或请求失败会中止并保留原 JSON。评价暂不可用时保留此前记录。运行后检查差异并推送更改。黑五档的史低基准固定在核对日，后续若出现更低现价会保留黑五档对照。
+使用 `--prices-only` 批量更新 Steam 国区价格。跨日更新时会将上一次采价写入价格曲线，同一天只保留最后一次报价。加 `--id 1091500` 可只更新单款。去掉 `--prices-only` 可同时更新可用评价，这时也可加 `--media` 刷新封面。遇到价格缺失、非人民币报价或请求失败会中止并保留原 JSON。评价暂不可用时保留此前记录。运行后检查差异并推送更改。黑五档的史低基准固定在核对日，后续若出现更低现价会保留黑五档对照。
 
 ## 验证
 

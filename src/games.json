@@ -18,7 +18,7 @@
     "original": 29800,
     "price": 29800,
     "discount": 0,
-    "checked": "2026-12-12T21:51+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 8940,
     "saleBase": 29800,
     "cut": 70,
@@ -128,6 +128,10 @@
       {
         "day": "2026-12-11",
         "price": 29800
+      },
+      {
+        "day": "2026-12-12",
+        "price": 29800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-27-bu-shu-da-cu-li.html",
@@ -155,7 +159,7 @@
     "original": 27900,
     "price": 27900,
     "discount": 0,
-    "checked": "2026-12-12T21:51+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 6975,
     "saleBase": 27900,
     "cut": 75,
@@ -269,6 +273,10 @@
       {
         "day": "2026-12-11",
         "price": 27900
+      },
+      {
+        "day": "2026-12-12",
+        "price": 27900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -294,7 +302,7 @@
     "original": 26800,
     "price": 26800,
     "discount": 0,
-    "checked": "2026-12-12T21:51+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 18760,
     "saleBase": 26800,
     "cut": 30,
@@ -408,6 +416,10 @@
       {
         "day": "2026-12-11",
         "price": 26800
+      },
+      {
+        "day": "2026-12-12",
+        "price": 26800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-steam-jin-ri-zhe-kou.html",
@@ -432,7 +444,7 @@
     "original": 9200,
     "price": 9200,
     "discount": 0,
-    "checked": "2026-12-12T21:51+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 2300,
     "saleBase": 9200,
     "cut": 75,
@@ -450,6 +462,10 @@
       {
         "price": 2300,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 9200
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-steam-jin-ri-zhe-kou.html",
@@ -472,7 +488,7 @@
     "original": 38400,
     "price": 38400,
     "discount": 0,
-    "checked": "2026-12-12T21:51+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 3840,
     "saleBase": 38400,
     "cut": 90,
@@ -490,6 +506,10 @@
       {
         "price": 3840,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 38400
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -512,7 +532,7 @@
     "original": 13600,
     "price": 13600,
     "discount": 0,
-    "checked": "2026-12-12T21:52+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 1360,
     "saleBase": 13600,
     "cut": 90,
@@ -530,6 +550,10 @@
       {
         "price": 1360,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 13600
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -552,7 +576,7 @@
     "original": 19800,
     "price": 19800,
     "discount": 0,
-    "checked": "2026-12-12T21:52+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 3960,
     "saleBase": 19800,
     "cut": 80,
@@ -650,6 +674,10 @@
       {
         "day": "2026-12-11",
         "price": 19800
+      },
+      {
+        "day": "2026-12-12",
+        "price": 19800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -674,7 +702,7 @@
     "original": 9500,
     "price": 9500,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 4750,
     "saleBase": 9500,
     "cut": 50,
@@ -692,6 +720,10 @@
       {
         "price": 4750,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 9500
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -718,7 +750,7 @@
     "original": 19800,
     "price": 19800,
     "discount": 0,
-    "checked": "2026-12-12T21:51+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 7920,
     "saleBase": 19800,
     "cut": 60,
@@ -748,6 +780,10 @@
       {
         "price": 7920,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 19800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -770,7 +806,7 @@
     "original": 8000,
     "price": 8000,
     "discount": 0,
-    "checked": "2026-12-12T21:53+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 4000,
     "saleBase": 8000,
     "cut": 50,
@@ -788,6 +824,10 @@
       {
         "price": 4000,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 8000
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-29-steam-jin-ri-shi-di.html",
@@ -812,7 +852,7 @@
     "original": 13800,
     "price": 13800,
     "discount": 0,
-    "checked": "2026-12-12T21:51+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 4830,
     "saleBase": 13800,
     "cut": 65,
@@ -830,6 +870,10 @@
       {
         "price": 4830,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 13800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -854,7 +898,7 @@
     "original": 15900,
     "price": 15900,
     "discount": 0,
-    "checked": "2026-12-12T21:51+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 7950,
     "saleBase": 15900,
     "cut": 50,
@@ -872,6 +916,10 @@
       {
         "price": 7950,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 15900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-steam-jin-ri-zhe-kou.html",
@@ -896,7 +944,7 @@
     "original": 8000,
     "price": 8000,
     "discount": 0,
-    "checked": "2026-12-12T21:52+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 2640,
     "saleBase": 8000,
     "cut": 67,
@@ -926,6 +974,10 @@
       {
         "price": 2640,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 8000
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-steam-jin-ri-zhe-kou.html",
@@ -952,7 +1004,7 @@
     "original": 22800,
     "price": 22800,
     "discount": 0,
-    "checked": "2026-12-12T21:52+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 1140,
     "saleBase": 22800,
     "cut": 95,
@@ -970,6 +1022,10 @@
       {
         "price": 1140,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 22800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -998,7 +1054,7 @@
     "original": 19800,
     "price": 19800,
     "discount": 0,
-    "checked": "2026-12-12T21:52+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 990,
     "saleBase": 19800,
     "cut": 95,
@@ -1016,6 +1072,10 @@
       {
         "price": 990,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 19800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -1038,7 +1098,7 @@
     "original": 24900,
     "price": 24900,
     "discount": 0,
-    "checked": "2026-12-12T21:52+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 6225,
     "saleBase": 24900,
     "cut": 75,
@@ -1128,6 +1188,10 @@
       {
         "day": "2026-12-11",
         "price": 24900
+      },
+      {
+        "day": "2026-12-12",
+        "price": 24900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-steam-jin-ri-zhe-kou.html",
@@ -1150,7 +1214,7 @@
     "original": 9800,
     "price": 9800,
     "discount": 0,
-    "checked": "2026-12-12T21:52+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 4900,
     "saleBase": 9800,
     "cut": 50,
@@ -1168,6 +1232,10 @@
       {
         "price": 4900,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 9800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -1194,7 +1262,7 @@
     "original": 34500,
     "price": 34500,
     "discount": 0,
-    "checked": "2026-12-12T21:53+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 13800,
     "saleBase": 34500,
     "cut": 60,
@@ -1212,6 +1280,10 @@
       {
         "price": 13800,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 34500
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -1234,7 +1306,7 @@
     "original": 28800,
     "price": 28800,
     "discount": 0,
-    "checked": "2026-12-12T21:53+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 1440,
     "saleBase": 28800,
     "cut": 95,
@@ -1252,6 +1324,10 @@
       {
         "price": 1440,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 28800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -1274,7 +1350,7 @@
     "original": 14800,
     "price": 14800,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 1480,
     "saleBase": 14800,
     "cut": 90,
@@ -1292,6 +1368,10 @@
       {
         "price": 1480,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 14800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-steam-jin-ri-zhe-kou.html",
@@ -1316,7 +1396,7 @@
     "original": 10800,
     "price": 10800,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 7560,
     "saleBase": 10800,
     "cut": 30,
@@ -1334,6 +1414,10 @@
       {
         "price": 7560,
         "day": "2026-11-28"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 10800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-27-bu-shu-da-cu-li.html",
@@ -1356,7 +1440,7 @@
     "original": 18800,
     "price": 18800,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 4700,
     "saleBase": 18800,
     "cut": 75,
@@ -1390,6 +1474,10 @@
       {
         "day": "2026-12-11",
         "price": 18800
+      },
+      {
+        "day": "2026-12-12",
+        "price": 18800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -1414,7 +1502,7 @@
     "original": 41400,
     "price": 41400,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 16560,
     "saleBase": 41400,
     "cut": 60,
@@ -1432,6 +1520,10 @@
       {
         "price": 16560,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 41400
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -1454,7 +1546,7 @@
     "original": 12900,
     "price": 12900,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 2580,
     "saleBase": 12900,
     "cut": 80,
@@ -1472,6 +1564,10 @@
       {
         "price": 2580,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 12900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -1497,7 +1593,7 @@
     "original": 19800,
     "price": 19800,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 9900,
     "saleBase": 19800,
     "cut": 50,
@@ -1515,6 +1611,10 @@
       {
         "price": 9900,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 19800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -1537,7 +1637,7 @@
     "original": 26900,
     "price": 5380,
     "discount": 80,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 4700,
     "saleBase": 18800,
     "cut": 75,
@@ -1555,6 +1655,10 @@
       {
         "price": 4700,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 5380
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -1581,7 +1685,7 @@
     "original": 19800,
     "price": 19800,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 5940,
     "saleBase": 19800,
     "cut": 70,
@@ -1691,6 +1795,10 @@
       {
         "day": "2026-12-11",
         "price": 19800
+      },
+      {
+        "day": "2026-12-12",
+        "price": 19800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-steam-jin-ri-zhe-kou.html",
@@ -1713,7 +1821,7 @@
     "original": 19800,
     "price": 19800,
     "discount": 0,
-    "checked": "2026-12-12T21:55+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 11880,
     "saleBase": 19800,
     "cut": 40,
@@ -1735,6 +1843,10 @@
       {
         "price": 11880,
         "day": "2026-11-28"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 19800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/steam-hei-se-xing-qi-wu-da.html",
@@ -1757,7 +1869,7 @@
     "original": 14900,
     "price": 14900,
     "discount": 0,
-    "checked": "2026-12-12T21:55+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 9685,
     "saleBase": 14900,
     "cut": 35,
@@ -1775,6 +1887,10 @@
       {
         "price": 9685,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 14900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -1799,7 +1915,7 @@
     "original": 11900,
     "price": 11900,
     "discount": 0,
-    "checked": "2026-12-12T21:55+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 4760,
     "saleBase": 11900,
     "cut": 60,
@@ -1829,6 +1945,10 @@
       {
         "price": 4760,
         "day": "2026-11-28"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 11900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/steam-hei-se-xing-qi-wu-da.html",
@@ -1857,7 +1977,7 @@
     "original": 17900,
     "price": 17900,
     "discount": 0,
-    "checked": "2026-12-12T21:55+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 6265,
     "saleBase": 17900,
     "cut": 65,
@@ -1875,6 +1995,10 @@
       {
         "price": 6265,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 17900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-steam-jin-ri-zhe-kou.html",
@@ -1897,7 +2021,7 @@
     "original": 19900,
     "price": 19900,
     "discount": 0,
-    "checked": "2026-12-12T22:04+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 6965,
     "saleBase": 19900,
     "cut": 65,
@@ -1915,6 +2039,10 @@
       {
         "price": 6965,
         "day": "2026-11-28"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 19900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/steam-hei-se-xing-qi-wu-da.html",
@@ -1937,7 +2065,7 @@
     "original": 16000,
     "price": 16000,
     "discount": 0,
-    "checked": "2026-12-12T21:56+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 8000,
     "saleBase": 16000,
     "cut": 50,
@@ -1995,6 +2123,10 @@
       {
         "day": "2026-12-11",
         "price": 16000
+      },
+      {
+        "day": "2026-12-12",
+        "price": 16000
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -2021,7 +2153,7 @@
     "original": 41400,
     "price": 41400,
     "discount": 0,
-    "checked": "2026-12-12T21:56+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 20700,
     "saleBase": 41400,
     "cut": 50,
@@ -2039,6 +2171,10 @@
       {
         "price": 20700,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 41400
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -2063,7 +2199,7 @@
     "original": 39800,
     "price": 39800,
     "discount": 0,
-    "checked": "2026-12-12T21:56+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 19900,
     "saleBase": 39800,
     "cut": 50,
@@ -2085,6 +2221,10 @@
       {
         "price": 19900,
         "day": "2026-11-28"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 39800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/steam-hei-se-xing-qi-wu-da.html",
@@ -2107,7 +2247,7 @@
     "original": 24800,
     "price": 24800,
     "discount": 0,
-    "checked": "2026-12-12T21:56+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 2480,
     "saleBase": 24800,
     "cut": 90,
@@ -2125,6 +2265,10 @@
       {
         "price": 2480,
         "day": "2026-11-28"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 24800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-steam-jin-ri-shi-di.html",
@@ -2149,7 +2293,7 @@
     "original": 6800,
     "price": 6800,
     "discount": 0,
-    "checked": "2026-12-12T21:56+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 1020,
     "saleBase": 6800,
     "cut": 85,
@@ -2179,6 +2323,10 @@
       {
         "price": 1020,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 6800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -2201,7 +2349,7 @@
     "original": 26800,
     "price": 26800,
     "discount": 0,
-    "checked": "2026-12-12T21:56+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 17956,
     "saleBase": 26800,
     "cut": 33,
@@ -2219,6 +2367,10 @@
       {
         "price": 17956,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 26800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -2244,7 +2396,7 @@
     "original": 24900,
     "price": 24900,
     "discount": 0,
-    "checked": "2026-12-12T21:56+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 14940,
     "saleBase": 24900,
     "cut": 40,
@@ -2266,6 +2418,10 @@
       {
         "price": 14940,
         "day": "2026-11-28"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 24900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/steam-hei-se-xing-qi-wu-da.html",
@@ -2291,7 +2447,7 @@
     "original": 6800,
     "price": 6800,
     "discount": 0,
-    "checked": "2026-12-12T21:56+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 1360,
     "saleBase": 6800,
     "cut": 80,
@@ -2309,6 +2465,10 @@
       {
         "price": 1360,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 6800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -2333,7 +2493,7 @@
     "original": 19800,
     "price": 19800,
     "discount": 0,
-    "checked": "2026-12-12T21:56+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 4950,
     "saleBase": 19800,
     "cut": 75,
@@ -2351,6 +2511,10 @@
       {
         "price": 4950,
         "day": "2026-11-28"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 19800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-steam-jin-ri-shi-di.html",
@@ -2373,7 +2537,7 @@
     "original": 7000,
     "price": 7000,
     "discount": 0,
-    "checked": "2026-12-12T21:56+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 3500,
     "saleBase": 7000,
     "cut": 50,
@@ -2391,6 +2555,10 @@
       {
         "price": 3500,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 7000
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -2413,7 +2581,7 @@
     "original": 12900,
     "price": 12900,
     "discount": 0,
-    "checked": "2026-12-12T21:56+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 5160,
     "saleBase": 12900,
     "cut": 60,
@@ -2431,6 +2599,10 @@
       {
         "price": 5160,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 12900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-steam-jin-ri-zhe-kou.html",
@@ -2453,7 +2625,7 @@
     "original": 23900,
     "price": 23900,
     "discount": 0,
-    "checked": "2026-12-12T21:56+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 4780,
     "saleBase": 23900,
     "cut": 80,
@@ -2471,6 +2643,10 @@
       {
         "price": 4780,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 23900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-steam-jin-ri-zhe-kou.html",
@@ -2493,7 +2669,7 @@
     "original": 5200,
     "price": 5200,
     "discount": 0,
-    "checked": "2026-12-12T21:56+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 2600,
     "saleBase": 5200,
     "cut": 50,
@@ -2515,6 +2691,10 @@
       {
         "price": 2600,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 5200
       }
     ],
     "article": "https://vgtip.3loumao.org/article/steam-hei-se-xing-qi-wu-da.html",
@@ -2539,7 +2719,7 @@
     "original": 29800,
     "price": 29800,
     "discount": 0,
-    "checked": "2026-12-12T21:52+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 8344,
     "saleBase": 29800,
     "cut": 72,
@@ -2561,6 +2741,10 @@
       {
         "price": 8344,
         "day": "2026-11-28"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 29800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/steam-hei-se-xing-qi-wu-da.html",
@@ -2583,7 +2767,7 @@
     "original": 23000,
     "price": 23000,
     "discount": 0,
-    "checked": "2026-12-12T21:52+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 6900,
     "saleBase": 23000,
     "cut": 70,
@@ -2601,6 +2785,10 @@
       {
         "price": 6900,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 23000
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -2623,7 +2811,7 @@
     "original": 33800,
     "price": 16900,
     "discount": 50,
-    "checked": "2026-12-12T21:52+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 14900,
     "saleBase": 29800,
     "cut": 50,
@@ -2645,6 +2833,10 @@
       {
         "price": 14900,
         "day": "2026-11-28"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 16900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/steam-hei-se-xing-qi-wu-da.html",
@@ -2667,7 +2859,7 @@
     "original": 34500,
     "price": 34500,
     "discount": 0,
-    "checked": "2026-12-12T21:53+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 13800,
     "saleBase": 34500,
     "cut": 60,
@@ -2685,6 +2877,10 @@
       {
         "price": 13800,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 34500
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -2711,7 +2907,7 @@
     "original": 34500,
     "price": 34500,
     "discount": 0,
-    "checked": "2026-12-12T21:53+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 23115,
     "saleBase": 34500,
     "cut": 33,
@@ -2729,6 +2925,10 @@
       {
         "price": 23115,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 34500
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -2753,7 +2953,7 @@
     "original": 39800,
     "price": 39800,
     "discount": 0,
-    "checked": "2026-12-12T21:53+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 26666,
     "saleBase": 39800,
     "cut": 33,
@@ -2775,6 +2975,10 @@
       {
         "price": 26666,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 39800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -2799,7 +3003,7 @@
     "original": 34800,
     "price": 34800,
     "discount": 0,
-    "checked": "2026-12-12T21:53+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 5220,
     "saleBase": 34800,
     "cut": 85,
@@ -2817,6 +3021,10 @@
       {
         "price": 5220,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 34800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -2839,7 +3047,7 @@
     "original": 24900,
     "price": 24900,
     "discount": 0,
-    "checked": "2026-12-12T21:53+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 9960,
     "saleBase": 24900,
     "cut": 60,
@@ -2857,6 +3065,10 @@
       {
         "price": 9960,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 24900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -2879,7 +3091,7 @@
     "original": 9900,
     "price": 9900,
     "discount": 0,
-    "checked": "2026-12-12T21:53+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 1980,
     "saleBase": 9900,
     "cut": 80,
@@ -2897,6 +3109,10 @@
       {
         "price": 1980,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 9900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -2923,7 +3139,7 @@
     "original": 39800,
     "price": 39800,
     "discount": 0,
-    "checked": "2026-12-12T21:53+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 26666,
     "saleBase": 39800,
     "cut": 33,
@@ -2941,6 +3157,10 @@
       {
         "price": 26666,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 39800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -2963,7 +3183,7 @@
     "original": 16800,
     "price": 16800,
     "discount": 0,
-    "checked": "2026-12-12T21:53+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 1680,
     "saleBase": 16800,
     "cut": 90,
@@ -2981,6 +3201,10 @@
       {
         "price": 1680,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 16800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -3005,7 +3229,7 @@
     "original": 20900,
     "price": 20900,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 10450,
     "saleBase": 20900,
     "cut": 50,
@@ -3023,6 +3247,10 @@
       {
         "price": 10450,
         "day": "2026-11-28"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 20900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/steam-hei-se-xing-qi-wu-da.html",
@@ -3045,7 +3273,7 @@
     "original": 7600,
     "price": 7600,
     "discount": 0,
-    "checked": "2026-12-12T21:53+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 4560,
     "saleBase": 7600,
     "cut": 40,
@@ -3063,6 +3291,10 @@
       {
         "price": 4560,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 7600
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -3085,7 +3317,7 @@
     "original": 34500,
     "price": 34500,
     "discount": 0,
-    "checked": "2026-12-12T21:53+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 11385,
     "saleBase": 34500,
     "cut": 67,
@@ -3103,6 +3335,10 @@
       {
         "price": 11385,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 34500
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -3125,7 +3361,7 @@
     "original": 9000,
     "price": 9000,
     "discount": 0,
-    "checked": "2026-12-12T21:53+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 900,
     "saleBase": 9000,
     "cut": 90,
@@ -3143,6 +3379,10 @@
       {
         "price": 900,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 9000
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -3165,7 +3405,7 @@
     "original": 14900,
     "price": 14900,
     "discount": 0,
-    "checked": "2026-12-12T21:53+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 3725,
     "saleBase": 14900,
     "cut": 75,
@@ -3183,6 +3423,10 @@
       {
         "price": 3725,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 14900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-steam-jin-ri-zhe-kou.html",
@@ -3205,7 +3449,7 @@
     "original": 12500,
     "price": 12500,
     "discount": 0,
-    "checked": "2026-12-12T21:53+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 3125,
     "saleBase": 12500,
     "cut": 75,
@@ -3223,6 +3467,10 @@
       {
         "price": 3125,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 12500
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-steam-jin-ri-zhe-kou.html",
@@ -3249,7 +3497,7 @@
     "original": 29800,
     "price": 29800,
     "discount": 0,
-    "checked": "2026-12-12T21:53+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 11920,
     "saleBase": 29800,
     "cut": 60,
@@ -3267,6 +3515,10 @@
       {
         "price": 11920,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 29800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -3289,7 +3541,7 @@
     "original": 28800,
     "price": 17280,
     "discount": 40,
-    "checked": "2026-12-12T21:53+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 13140,
     "saleBase": 21900,
     "cut": 40,
@@ -3307,6 +3559,10 @@
       {
         "price": 13140,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 17280
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -3332,7 +3588,7 @@
     "original": 8800,
     "price": 8800,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 4400,
     "saleBase": 8800,
     "cut": 50,
@@ -3350,6 +3606,10 @@
       {
         "price": 4400,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 8800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -3372,7 +3632,7 @@
     "original": 41400,
     "price": 41400,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 20700,
     "saleBase": 41400,
     "cut": 50,
@@ -3390,6 +3650,10 @@
       {
         "price": 20700,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 41400
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -3412,7 +3676,7 @@
     "original": 29800,
     "price": 29800,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 8344,
     "saleBase": 29800,
     "cut": 72,
@@ -3434,6 +3698,10 @@
       {
         "price": 8344,
         "day": "2026-11-28"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 29800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/steam-hei-se-xing-qi-wu-da.html",
@@ -3456,7 +3724,7 @@
     "original": 8800,
     "price": 8800,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 3520,
     "saleBase": 8800,
     "cut": 60,
@@ -3474,6 +3742,10 @@
       {
         "price": 3520,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 8800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -3496,7 +3768,7 @@
     "original": 6800,
     "price": 6800,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 1700,
     "saleBase": 6800,
     "cut": 75,
@@ -3514,6 +3786,10 @@
       {
         "price": 1700,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 6800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -3536,7 +3812,7 @@
     "original": 29800,
     "price": 29800,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 19966,
     "saleBase": 29800,
     "cut": 33,
@@ -3558,6 +3834,10 @@
       {
         "price": 19966,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 29800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/steam-hei-se-xing-qi-wu-da.html",
@@ -3580,7 +3860,7 @@
     "original": 16900,
     "price": 4225,
     "discount": 75,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 3250,
     "saleBase": 13000,
     "cut": 75,
@@ -3598,6 +3878,10 @@
       {
         "price": 3250,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 4225
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -3620,7 +3904,7 @@
     "original": 21000,
     "price": 8400,
     "discount": 60,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 3800,
     "saleBase": 9500,
     "cut": 60,
@@ -3638,6 +3922,10 @@
       {
         "price": 3800,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 8400
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -3660,7 +3948,7 @@
     "original": 4000,
     "price": 4000,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 1600,
     "saleBase": 4000,
     "cut": 60,
@@ -3678,6 +3966,10 @@
       {
         "price": 1600,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 4000
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -3700,7 +3992,7 @@
     "original": 8500,
     "price": 8500,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 4250,
     "saleBase": 8500,
     "cut": 50,
@@ -3718,6 +4010,10 @@
       {
         "price": 4250,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 8500
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -3740,7 +4036,7 @@
     "original": 7600,
     "price": 7600,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 3800,
     "saleBase": 7600,
     "cut": 50,
@@ -3758,6 +4054,10 @@
       {
         "price": 3800,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 7600
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -3780,7 +4080,7 @@
     "original": 19800,
     "price": 19800,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 5940,
     "saleBase": 19800,
     "cut": 70,
@@ -3798,6 +4098,10 @@
       {
         "price": 5940,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 19800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -3820,7 +4124,7 @@
     "original": 9000,
     "price": 9000,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 2250,
     "saleBase": 9000,
     "cut": 75,
@@ -3838,6 +4142,10 @@
       {
         "price": 2250,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 9000
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -3860,7 +4168,7 @@
     "original": 3900,
     "price": 3900,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 2535,
     "saleBase": 3900,
     "cut": 35,
@@ -3878,6 +4186,10 @@
       {
         "price": 2535,
         "day": "2026-11-28"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 3900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-27-bu-shu-da-cu-li.html",
@@ -3900,7 +4212,7 @@
     "original": 19800,
     "price": 19800,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 7920,
     "saleBase": 19800,
     "cut": 60,
@@ -3918,6 +4230,10 @@
       {
         "price": 7920,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 19800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -3940,7 +4256,7 @@
     "original": 29800,
     "price": 29800,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 5960,
     "saleBase": 29800,
     "cut": 80,
@@ -3958,6 +4274,10 @@
       {
         "price": 5960,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 29800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -3980,7 +4300,7 @@
     "original": 9200,
     "price": 9200,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 5520,
     "saleBase": 9200,
     "cut": 40,
@@ -4010,6 +4330,10 @@
       {
         "price": 5520,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 9200
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -4032,7 +4356,7 @@
     "original": 7600,
     "price": 7600,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 4560,
     "saleBase": 7600,
     "cut": 40,
@@ -4050,6 +4374,10 @@
       {
         "price": 4560,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 7600
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -4072,7 +4400,7 @@
     "original": 28400,
     "price": 28400,
     "discount": 0,
-    "checked": "2026-12-12T21:54+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 14200,
     "saleBase": 28400,
     "cut": 50,
@@ -4090,6 +4418,10 @@
       {
         "price": 14200,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 28400
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -4112,7 +4444,7 @@
     "original": 12400,
     "price": 12400,
     "discount": 0,
-    "checked": "2026-12-12T21:55+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 6200,
     "saleBase": 12400,
     "cut": 50,
@@ -4134,6 +4466,10 @@
       {
         "price": 6200,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 12400
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -4156,7 +4492,7 @@
     "original": 14900,
     "price": 14900,
     "discount": 0,
-    "checked": "2026-12-12T21:55+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 7450,
     "saleBase": 14900,
     "cut": 50,
@@ -4174,6 +4510,10 @@
       {
         "price": 7450,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 14900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -4196,7 +4536,7 @@
     "original": 1500,
     "price": 1500,
     "discount": 0,
-    "checked": "2026-12-12T21:55+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 1005,
     "saleBase": 1500,
     "cut": 33,
@@ -4214,6 +4554,10 @@
       {
         "price": 1005,
         "day": "2026-11-28"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 1500
       }
     ],
     "article": "https://vgtip.3loumao.org/article/steam-hei-se-xing-qi-wu-da.html",
@@ -4236,7 +4580,7 @@
     "original": 5800,
     "price": 5800,
     "discount": 0,
-    "checked": "2026-12-12T21:55+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 580,
     "saleBase": 5800,
     "cut": 90,
@@ -4250,6 +4594,10 @@
       {
         "day": "2026-11-29",
         "price": 580
+      },
+      {
+        "day": "2026-12-12",
+        "price": 5800
       }
     ],
     "article": "",
@@ -4272,7 +4620,7 @@
     "original": 29800,
     "price": 29800,
     "discount": 0,
-    "checked": "2026-12-12T21:55+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 11920,
     "saleBase": 29800,
     "cut": 60,
@@ -4294,6 +4642,10 @@
       {
         "price": 11920,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 29800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/steam-hei-se-xing-qi-wu-da.html",
@@ -4316,7 +4668,7 @@
     "original": 9800,
     "price": 9800,
     "discount": 0,
-    "checked": "2026-12-12T21:55+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 5390,
     "saleBase": 9800,
     "cut": 45,
@@ -4334,6 +4686,10 @@
       {
         "price": 5390,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 9800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-steam-jin-ri-zhe-kou.html",
@@ -4356,7 +4712,7 @@
     "original": 34500,
     "price": 34500,
     "discount": 0,
-    "checked": "2026-12-12T21:55+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 17250,
     "saleBase": 34500,
     "cut": 50,
@@ -4378,6 +4734,10 @@
       {
         "price": 17250,
         "day": "2026-11-28"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 34500
       }
     ],
     "article": "https://vgtip.3loumao.org/article/steam-hei-se-xing-qi-wu-da.html",
@@ -4400,7 +4760,7 @@
     "original": 5900,
     "price": 5900,
     "discount": 0,
-    "checked": "2026-12-12T21:55+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 2950,
     "saleBase": 5900,
     "cut": 50,
@@ -4422,6 +4782,10 @@
       {
         "price": 2950,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 5900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/steam-hei-se-xing-qi-wu-da.html",
@@ -4444,7 +4808,7 @@
     "original": 14900,
     "price": 14900,
     "discount": 0,
-    "checked": "2026-12-12T21:55+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 1341,
     "saleBase": 14900,
     "cut": 91,
@@ -4462,6 +4826,10 @@
       {
         "price": 1341,
         "day": "2026-11-27"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 14900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-26-deng-deng-dang-de-sheng.html",
@@ -4484,7 +4852,7 @@
     "original": 4500,
     "price": 4500,
     "discount": 0,
-    "checked": "2026-12-12T21:55+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 2700,
     "saleBase": 4500,
     "cut": 40,
@@ -4502,6 +4870,10 @@
       {
         "price": 2700,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 4500
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -4524,7 +4896,7 @@
     "original": 6800,
     "price": 6800,
     "discount": 0,
-    "checked": "2026-12-12T22:04+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 4080,
     "saleBase": 6800,
     "cut": 40,
@@ -4542,6 +4914,10 @@
       {
         "price": 4080,
         "day": "2026-11-28"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 6800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/steam-hei-se-xing-qi-wu-da.html",
@@ -4564,7 +4940,7 @@
     "original": 29800,
     "price": 29800,
     "discount": 0,
-    "checked": "2026-12-12T21:55+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 11920,
     "saleBase": 29800,
     "cut": 60,
@@ -4582,6 +4958,10 @@
       {
         "price": 11920,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 29800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -4604,7 +4984,7 @@
     "original": 9900,
     "price": 9900,
     "discount": 0,
-    "checked": "2026-12-12T21:55+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 4950,
     "saleBase": 9900,
     "cut": 50,
@@ -4622,6 +5002,10 @@
       {
         "price": 4950,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 9900
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
@@ -4644,7 +5028,7 @@
     "original": 5900,
     "price": 5900,
     "discount": 0,
-    "checked": "2026-12-12T21:55+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 2950,
     "saleBase": 5900,
     "cut": 50,
@@ -4742,6 +5126,10 @@
       {
         "day": "2026-12-11",
         "price": 5900
+      },
+      {
+        "day": "2026-12-12",
+        "price": 5900
       }
     ],
     "article": "",
@@ -4762,9 +5150,9 @@
     "online": true,
     "coop": true,
     "original": 3300,
-    "price": 2046,
-    "discount": 38,
-    "checked": "2026-12-12T21:55+08:00",
+    "price": 3300,
+    "discount": 0,
+    "checked": "2026-12-16T16:58+08:00",
     "low": 2046,
     "saleBase": 3300,
     "cut": 38,
@@ -4777,6 +5165,10 @@
     "history": [
       {
         "day": "2026-11-29",
+        "price": 2046
+      },
+      {
+        "day": "2026-12-12",
         "price": 2046
       }
     ],
@@ -4798,9 +5190,9 @@
     "online": true,
     "coop": true,
     "original": 7900,
-    "price": 5135,
-    "discount": 35,
-    "checked": "2026-12-12T21:55+08:00",
+    "price": 7900,
+    "discount": 0,
+    "checked": "2026-12-16T16:58+08:00",
     "low": 5135,
     "saleBase": 7900,
     "cut": 35,
@@ -4813,6 +5205,10 @@
     "history": [
       {
         "day": "2026-11-29",
+        "price": 5135
+      },
+      {
+        "day": "2026-12-12",
         "price": 5135
       }
     ],
@@ -4836,7 +5232,7 @@
     "original": 6800,
     "price": 6800,
     "discount": 0,
-    "checked": "2026-12-12T22:04+08:00",
+    "checked": "2026-12-16T16:58+08:00",
     "low": 1700,
     "saleBase": 6800,
     "cut": 75,
@@ -4854,6 +5250,10 @@
       {
         "price": 1700,
         "day": "2026-11-29"
+      },
+      {
+        "day": "2026-12-12",
+        "price": 6800
       }
     ],
     "article": "https://vgtip.3loumao.org/article/11-28-steam-ying-lai-hei-wu.html",
