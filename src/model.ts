@@ -19,17 +19,13 @@ const days = games.map((g) => g.checked.slice(0, 10)).sort()
 export const checked = days[0] === days.at(-1) ? days[0] : days[0] + ' — ' + days.at(-1)
 export const storeUrl = (g: Game) => 'https://store.steampowered.com/app/' + g.id + '/?cc=cn&l=schinese'
 export const tip = (g: Game) =>
-  g.price <= g.low ? '现在入手' : g.discount && g.price < g.low * 1.2 ? '建议观望' : '等冬促'
-export const advice = (g: Game) =>
-  g.price <= g.low
-    ? '本次采价已达到或低于黑五档史低。打算近期游玩，可以先核对商店结算价。'
-    : '现价比黑五档史低高 ' +
-      money(g.price - g.low) +
-      '。' +
-      (g.discount ? '折扣还在，但仍有差价。' : '本次采价时已恢复原价。') +
-      '冬促可把 ' +
-      money(g.low) +
-      ' 作为参考，不保证返场。'
+  g.price <= g.low ? '现在入手' : g.discount && g.price < g.low * 1.2 ? '建议观望' : '等降价'
+export function advice(g: Game) {
+  if (g.price < g.low) return `现价比黑五低 ${money(g.low - g.price)}。购买前请核对商店结算价。`
+  if (g.price === g.low) return '现价与黑五低价持平。购买前请核对商店结算价。'
+  const status = g.discount ? '目前有折扣' : '目前按原价出售'
+  return `${status}，比黑五低价高 ${money(g.price - g.low)}。可以等到接近 ${money(g.low)} 时再考虑入手。`
+}
 export const groups = [...new Set(games.map((g) => g.genre))]
 export const levels = [10, 30, 50, 100, 200]
 export const sorts = [

@@ -38,7 +38,7 @@ git push -u origin main
 - 国区最低价按 [SteamDB](https://steamdb.info/) 各 App 的 Chinese Yuan 行核对，核对日为 2026-12-12。96 款另有同期 VGTip 折扣清单链接，另 4 款使用当期国区降价事件或 [PDEX](https://www.ailiban.com/learn/steam-compare.html) 每日记录。部分盘点只展示到角，按同一游戏、原价和折扣核对后保留人民币分值。新低标签来源为[当期盘点](https://vgtip.3loumao.org/article/steam-hei-se-xing-qi-wu-da.html)，平史低需有更早同价记录。无法确定首次出现时间时仅写史低。
 - 现价来自 Steam 商店 appdetails 的 cc=cn 快照。黑五记录单独保留，历史曲线仅连接可用记录，采样间隔不等。普通折扣、史低和现价均不包含第三方券、激活码或额外 DLC。详情页提供单款游戏来源，日期采用北京时间，早期 SteamStats 图表日期沿用来源。
 - `src/games.json` 中金额单位均为分。low 为黑五档史低，saleBase 为当时原价，cut 为当时减免百分比。date 为降价事件，proof 为黑五档佐证日，article 为同期清单。original、price、discount、checked 分别是更新时的原价、售价、减免百分比及采价时间。
-- 游戏介绍和 TOP 10 为编辑选评。建议依据现价与黑五档史低比较，达到参考低价时建议入手，有折扣且高出不足 20% 时观望，其余建议等冬促。实际成交价以商店为准。心愿单使用当前浏览器的本地存储，不写入 Steam 账号。
+- 游戏介绍和 TOP 10 为编辑选评。建议依据现价与黑五档史低比较，达到参考低价时建议入手，有折扣且高出不足 20% 时观望，其余建议等降价。实际成交价以商店为准。心愿单使用当前浏览器的本地存储，不写入 Steam 账号。
 
 ## 手动更新价格
 
